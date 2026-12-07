@@ -45,7 +45,6 @@ files:
     contentPackage:
       name: aem-hal-browser-aem-cms-rewriter-config
       packageType: application
-      acHandling: merge
       rootPath: /apps/aem-hal-browser/config/rewriter
 
 # Application package

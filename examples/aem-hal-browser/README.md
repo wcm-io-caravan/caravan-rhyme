@@ -31,8 +31,8 @@ You can deploy individual bundles or content packages to the local AEM instances
 
 ### System requirements
 
-* Java 8
-* Apache Maven 3.6.0 or higher
+* JDK 21 or higher (the application targets Java 11)
+* Apache Maven 3.8.6 or higher
 * AEM 6.5 author instance running on port 4502
 * Optional: AEM 6.5 publish instance running on port 4503
 * Include the [Adobe Public Maven Repository][adobe-public-maven-repo] in your maven settings, see [wcm.io Maven Repositories][wcmio-maven] for details.
