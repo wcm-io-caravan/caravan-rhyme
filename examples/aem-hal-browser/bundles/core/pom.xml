@@ -35,7 +35,7 @@
 
     <!-- wcm.io Caravan Rhyme and dependencies-->
     <dependency>
-      <groupId>.io.wcm.caravan</groupId>
+      <groupId>io.wcm.caravan</groupId>
       <artifactId>io.wcm.caravan.rhyme.aem</artifactId>
       <scope>provided</scope>
     </dependency>
