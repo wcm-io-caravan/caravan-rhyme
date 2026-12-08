@@ -48,7 +48,7 @@
   <properties>
     <site.url.module.prefix>rhyme/docs-maven-plugin</site.url.module.prefix>
 
-    <maven.version>3.6.3</maven.version>
+    <maven.version>3.8.6</maven.version>
   </properties>
 
   <prerequisites>
@@ -67,7 +67,7 @@
     <dependency>
       <groupId>com.github.jknack</groupId>
       <artifactId>handlebars</artifactId>
-      <version>4.3.0</version>
+      <version>4.5.2</version>
       <scope>compile</scope>
     </dependency>
 
@@ -93,7 +93,7 @@
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
       <artifactId>plexus-utils</artifactId>
-      <version>3.4.1</version>
+      <version>3.6.1</version>
       <scope>compile</scope>
     </dependency>
 
@@ -101,7 +101,7 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-lang3</artifactId>
-      <version>3.3.2</version>
+      <version>3.18.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -137,7 +137,7 @@
     <dependency>
       <groupId>org.assertj</groupId>
       <artifactId>assertj-core</artifactId>
-      <version>3.22.0</version>
+      <version>3.27.7</version>
       <scope>test</scope>
     </dependency>
 

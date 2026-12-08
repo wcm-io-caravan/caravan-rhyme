@@ -39,6 +39,8 @@ import com.thoughtworks.qdox.library.SortedClassLibraryBuilder;
 import com.thoughtworks.qdox.model.JavaClass;
 import com.thoughtworks.qdox.model.JavaMethod;
 
+import io.wcm.caravan.rhyme.api.exceptions.HalApiDeveloperException;
+
 
 class DocumentationUtilsTest {
 
@@ -136,8 +138,9 @@ class DocumentationUtilsTest {
     Throwable ex = catchThrowable(() -> DocumentationUtils.getPublicFields(null));
 
     assertThat(ex)
+        .isInstanceOf(HalApiDeveloperException.class)
         .hasMessageStartingWith("Failed to lookup fields for ")
-        .hasRootCauseInstanceOf(IllegalArgumentException.class);
+        .hasCauseInstanceOf(RuntimeException.class);
   }
 
 

@@ -383,8 +383,11 @@ class RelatedResourceTest {
     List<ResourceWithRequiredState> embedded2 = resource.getItems()
         .collect(Collectors.toList());
 
-    assertThat(embedded1)
-        .containsExactlyElementsOf(embedded2);
+    assertThat(embedded1).hasSize(numItems);
+    assertThat(embedded2).hasSize(numItems);
+    for (int i = 0; i < numItems; i++) {
+      assertThat(embedded1.get(i)).isSameAs(embedded2.get(i));
+    }
   }
 
   @Test
