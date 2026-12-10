@@ -22,8 +22,8 @@
     <java.version>11</java.version>
 
     <!-- AEM instance parameters -->
-    <sling.url>http://localhost:4502</sling.url>
-    <sling.publish.url>http://localhost:4503</sling.publish.url>
+    <sling.url>http://localhost:45025</sling.url>
+    <sling.publish.url>http://localhost:45035</sling.publish.url>
 
     <!-- Set to 'enabled' to activate org.eclipse.jdt.core.compiler.annotation.nullanalysis feature in eclipse settings -->
     <eclipse.settings.nullanalysis>enabled</eclipse.settings.nullanalysis>
