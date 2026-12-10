@@ -81,12 +81,6 @@
 
       <dependency>
         <groupId>org.apache.sling</groupId>
-        <artifactId>org.apache.sling.models.impl</artifactId>
-        <!-- Sling Models 2.x requires Sling API 3 and Jakarta Servlet, unavailable in AEM 6.5. -->
-        <version>1.7.8</version>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.sling</groupId>
         <artifactId>org.apache.sling.caconfig.api</artifactId>
         <version>1.3.0</version>
       </dependency>

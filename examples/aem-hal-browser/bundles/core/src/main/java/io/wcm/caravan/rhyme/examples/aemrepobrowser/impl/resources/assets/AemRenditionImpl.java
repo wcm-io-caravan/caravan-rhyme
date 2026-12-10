@@ -1,5 +1,6 @@
 package io.wcm.caravan.rhyme.examples.aemrepobrowser.impl.resources.assets;
 
+import java.util.EnumSet;
 import java.util.Optional;
 
 import javax.annotation.PostConstruct;
@@ -25,6 +26,7 @@ import io.wcm.handler.media.MediaHandler;
 import io.wcm.handler.media.Rendition;
 import io.wcm.handler.media.format.MediaFormat;
 import io.wcm.handler.media.format.MediaFormatBuilder;
+import io.wcm.handler.mediasource.dam.AemRenditionType;
 
 @Model(adaptables = SlingRhyme.class, adapters = AemRendition.class)
 public class AemRenditionImpl extends AbstractLinkableResource implements AemRendition {
@@ -73,7 +75,8 @@ public class AemRenditionImpl extends AbstractLinkableResource implements AemRen
     MediaFormat format = formatBuilder.build();
 
     return mediaHandler.get(resource.getPath())
-        .args(new MediaArgs(format).autoCrop(true));
+        .args(new MediaArgs(format).autoCrop(true)
+            .includeAssetAemRenditions(EnumSet.of(AemRenditionType.WEB_RENDITION, AemRenditionType.VIDEO_RENDITION)));
   }
 
   @Override
