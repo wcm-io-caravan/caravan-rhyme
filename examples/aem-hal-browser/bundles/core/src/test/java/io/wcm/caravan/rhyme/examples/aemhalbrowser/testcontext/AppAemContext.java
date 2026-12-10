@@ -7,6 +7,7 @@ import static io.wcm.testing.mock.wcmio.sling.ContextPlugins.WCMIO_SLING;
 import static io.wcm.testing.mock.wcmio.wcm.ContextPlugins.WCMIO_WCM;
 import static org.apache.sling.testing.mock.caconfig.ContextPlugins.CACONFIG;
 
+import org.apache.sling.testing.mock.osgi.context.OsgiContextImpl;
 import org.jetbrains.annotations.NotNull;
 
 import io.wcm.caravan.rhyme.aem.impl.HalApiServlet;
@@ -40,7 +41,7 @@ public class AppAemContext extends AemContext {
   /**
    * Custom set up rules required in all unit tests.
    */
-  static void registerOsgiServices(@NotNull AemContext context) {
+  static void registerOsgiServices(@NotNull OsgiContextImpl context) {
 
     context.registerInjectActivateService(new AemHalBrowserResourceRegistration());
 

@@ -51,12 +51,17 @@
       <artifactId>io.wcm.caravan.hal.browser</artifactId>
       <scope>provided</scope>
     </dependency>
-
     <dependency>
-      <groupId>org.apache.sling</groupId>
-      <artifactId>org.apache.sling.models.impl</artifactId>
+      <groupId>io.wcm.caravan</groupId>
+      <artifactId>wcm-io-handy-uri-templates</artifactId>
       <scope>provided</scope>
     </dependency>
+    <dependency>
+      <groupId>joda-time</groupId>
+      <artifactId>joda-time</artifactId>
+      <scope>provided</scope>
+    </dependency>
+
     <dependency>
       <groupId>org.apache.sling</groupId>
       <artifactId>org.apache.sling.caconfig.api</artifactId>
@@ -124,7 +129,8 @@
                 io.reactivex.rxjava3,
                 com.damnhandy,
                 com.fasterxml.jackson.core,
-                com.fasterxml.jackson.datatype
+                com.fasterxml.jackson.datatype,
+                joda-time
               </groupId>
               <type>jar</type>
             </embedded>
@@ -134,8 +140,6 @@
                 org.apache.sling
               </groupId>
               <artifactId>
-                <!-- Latest Sling Models -->
-                org.apache.sling.models.impl,
                 <!-- Latest Sling Context-Aware Configuration -->
                 org.apache.sling.caconfig.api,
                 org.apache.sling.caconfig.spi,
